@@ -439,15 +439,49 @@ footer {
 
 @media (max-width: 480px) {
     .container {
-        padding: 35px 14px;
+        padding: 30px 14px;
+    }
+
+    .intro-screen,
+    .wish-screen {
+        width: 100%;
     }
 
     .wish-screen {
-        padding: 25px 18px;
+        padding: 22px 16px;
+        border-radius: 20px;
+    }
+
+    .small-label,
+    .top-label {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    h1 {
+        font-size: clamp(38px, 11vw, 52px);
+    }
+
+    .year {
+        font-size: clamp(65px, 19vw, 90px);
+    }
+
+    h2 {
+        font-size: clamp(30px, 9vw, 42px);
     }
 
     .wish-content > p {
         font-size: 13px;
+        line-height: 1.9;
+    }
+
+    .special-card {
+        padding: 18px 14px;
+    }
+
+    .open-button,
+    .replay-button {
+        max-width: 100%;
     }
 }
 
